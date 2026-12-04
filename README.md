@@ -9,4 +9,4 @@ Bu depo, Vijeo Citect / AVEVA Plant SCADA üzerinde geliştirilen SCADA projesin
 Projeyi bilgisayarınızda yetki sorunu yaşamayacağınız herhangi bir dizine (örneğin `C:\Projeler\` veya `Belgelerim`) klonlayın:
 
 ```bash
-git clone [https://github.com/EmirUzlucan/SCADA.git](https://github.com/EmirUzlucan/SCADA.git)
+git clone https://github.com/EmirUzlucan/SCADA.git
