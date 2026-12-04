@@ -1,0 +1,9 @@
+@"
+*.rdb
+*.dat
+*.idx
+*.bak
+*.log
+*.err
+Compile/
+"@ | Out-File -FilePath .gitignore -Encoding utf8

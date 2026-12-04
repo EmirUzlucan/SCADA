@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<template desc="Equipment template">
+
+  <param name="type">
+    <string name="name">Motor</string>
+    <string name="ref">Motor</string>
+    <string name="blank"></string>
+    <string name="wildcard"></string>
+  </param>
+
+  <!-- ===================================================
+        Input Section - Equipment
+       ===================================================
+  -->
+  <input name="equipment" file="equip.dbf" desc="Equipment Database">
+    <field name="name"></field>
+    <field name="cluster"></field>
+    <field name="type"></field>
+    <field name="iodevice"></field>
+    <array name="iodevice_list">{Split('{iodevice}',',')}</array>
+    <field name="tagprefix"></field>
+    <field name="area"></field>
+    <field name="page"></field>
+    <array name="page_list">{Split('{page}',',')}</array>
+    <field name="help"></field>
+    <field name="location"></field>
+    <field name="comment"></field>
+    <field name="scheduled"></field>
+    <field name="defstate"></field>
+    <field name="param"></field>
+    <array name="param_list">{ToProperty('{param}','=',';')}</array>
+    <field name="custom1"></field>
+    <field name="custom2"></field>
+    <field name="custom3"></field>
+    <field name="custom4"></field>
+    <field name="custom5"></field>
+    <field name="custom6"></field>
+    <field name="custom7"></field>
+    <field name="custom8"></field>
+  </input>
+
+  <!-- ===================================================
+        Output Section - Motor (Tags)
+       ===================================================
+  -->
+  <output name="Var.Running" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.Run</field>
+    <field name="name" key="true">{equipment.tagprefix}_RUNNING</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_Running</field>
+    <field name="comment">{equipment.comment} Running Status</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">Running</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.Stopped" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.Stopped</field>
+    <field name="name" key="true">{equipment.tagprefix}_STOPPED</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_Stopped</field>
+    <field name="comment">{equipment.comment} Stopped Status</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">Stopped</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.Auto" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.Auto</field>
+    <field name="name" key="true">{equipment.tagprefix}_AUTO</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_Auto</field>
+    <field name="comment">{equipment.comment} Auto \ Manual Status</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">Auto</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.Local" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.Local</field>
+    <field name="name" key="true">{equipment.tagprefix}_LOCAL</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_Local</field>
+    <field name="comment">{equipment.comment} Local \ Remote Status</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">Local</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.OutOfService" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.OutOfService</field>
+    <field name="name" key="true">{equipment.tagprefix}_OutOfService</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_OutOfService</field>
+    <field name="comment">{equipment.comment} Out of Service Status</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">OutOfService</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.Alert" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.Alert</field>
+    <field name="name" key="true">{equipment.tagprefix}_FAIL</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_Fail</field>
+    <field name="comment">{equipment.comment} Alert Indication</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">Alert</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.Intlock" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.Intlock</field>
+    <field name="name" key="true">{equipment.tagprefix}_ILOCK</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_ILock</field>
+    <field name="comment">{equipment.comment} Interlock Status</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">Intlock</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.Start" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.Start</field>
+    <field name="name" key="true">{equipment.tagprefix}_STARTCMD</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_Start</field>
+    <field name="comment">{equipment.comment} Start Command</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">Start</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.Stop" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.Stop</field>
+    <field name="name" key="true">{equipment.tagprefix}_STOPCMD</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_Stop</field>
+    <field name="comment">{equipment.comment} Stop Command</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">Stop</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.IntBypass" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.IntBypass</field>
+    <field name="name" key="true">{equipment.tagprefix}_ILOCKCMD</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_ILockBy</field>
+    <field name="comment">{equipment.comment} Interlock Bypass Command</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">IntBypass</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.Reset" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.Reset</field>
+    <field name="name" key="true">{equipment.tagprefix}_RESETCMD</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_Reset</field>
+    <field name="comment">{equipment.comment} Reset Command</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">Reset</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.FailStart" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.FailStart</field>
+    <field name="name" key="true">{equipment.tagprefix}_FAILSTART</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_FailStart</field>
+    <field name="comment">{equipment.comment} Failed to Start</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">FailStart</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <output name="Var.FailStop" file="variable.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode">11</field>
+    <field name="taggenlink" load="true">Motor.FailStop</field>
+    <field name="name" key="true">{equipment.tagprefix}_FAILSTOP</field>
+    <field name="type">DIGITAL</field>
+    <field name="unit">{equipment.iodevice}</field>
+    <field name="addr">{equipment.tagprefix}_FailStop</field>
+    <field name="comment">{equipment.comment} Failed to Stop</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">FailStop</field>
+    <field name="equip">{equipment.name}</field>
+    <field name="historian">TRUE</field>
+  </output>
+
+  <!-- ===================================================
+        Output Section - Alarms
+       ===================================================
+  -->
+
+  <output name="Alm.FailStart" file="digalm.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode"></field>
+    <field name="taggenlink" load="true">Motor.FailStart</field>
+    <field name="tag" key="true">{equipment.tagprefix}_FAILSTART</field>
+    <field name="name">{equipment.comment}</field>
+    <field name="desc">Failed to Start</field>
+    <field name="var_a">{equipment.name}.FailStart</field>
+    <field name="var_b"></field>
+    <field name="category">1</field>
+    <field name="area">{equipment.area}</field>
+    <field name="priv"></field>
+    <field name="help">{equipment.help}</field>
+    <field name="comment">{equipment.comment} Failed to Start</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">FailStart</field>
+    <field name="equip">{equipment.name}</field>
+  </output>
+
+  <output name="Alm.FailStop" file="digalm.dbf" filter="'{equipment.type}={type.name}'">
+    <field name="linked">1</field>
+    <field name="editcode"></field>
+    <field name="taggenlink" load="true">Motor.FailStop</field>
+    <field name="tag" key="true">{equipment.tagprefix}_FAILSTOP</field>
+    <field name="name">{equipment.comment}</field>
+    <field name="desc">Failed to Stop</field>
+    <field name="var_a">{equipment.name}.FailStop</field>
+    <field name="var_b"></field>
+    <field name="category">1</field>
+    <field name="area">{equipment.area}</field>
+    <field name="priv"></field>
+    <field name="help">{equipment.help}</field>
+    <field name="comment">{equipment.comment} Failed to Stop</field>
+    <field name="cluster">{equipment.cluster}</field>
+    <field name="item">FailStop</field>
+    <field name="equip">{equipment.name}</field>
+  </output>
+
+</template>
