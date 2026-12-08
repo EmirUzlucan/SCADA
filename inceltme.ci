@@ -1,0 +1,17 @@
+FUNCTION AnaSilindir()
+    ana_silindir_motor = 1;
+    WHILE ana_silindir_sensor > 25 DO
+        ana_silindir_sensor = ana_silindir_sensor - 1;
+        Sleep(1);
+    END
+    ana_silindir_motor = 0;
+END
+
+FUNCTION UcSilindir()
+    uc_silindir_motor = 1;
+    WHILE uc_silindir_sensor > 18 DO
+        uc_silindir_sensor = uc_silindir_sensor - 1;
+        Sleep(1);
+    END
+    uc_silindir_motor = 0;
+END
