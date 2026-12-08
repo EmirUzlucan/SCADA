@@ -10,3 +10,4 @@ ana_silindir_sensor	IODev	%M5	uretim	ana_silindir_sensor	ana_silindir_sensor
 konveyor_band	IODev	%M6	uretim	konveyor_band	konveyor_band
 sistem_reset	IODev	%M7	uretim	sistem_reset	sistem_reset
 seker_tozu_tanki	IODev	%MW3	uretim	seker_tozu_tanki	seker_tozu_tanki
+uyari	IODev	%M8	uretim	uyari	uyari

@@ -1,0 +1,49 @@
+FUNCTION TankAzalt()
+    IF karistirici_motor = 1 THEN
+        IF sut_tozu_tanki > 10 THEN
+            sut_tozu_tanki = sut_tozu_tanki - 10;
+            Ana_Tank_Seviye = Ana_Tank_Seviye + 10;
+        ELSE
+        	Ana_Tank_Seviye = Ana_Tank_Seviye + sut_tozu_tanki;
+            sut_tozu_tanki = 0;
+        END
+        IF kakao_likoru_tanki > 10 THEN
+            kakao_likoru_tanki = kakao_likoru_tanki - 10;
+            Ana_Tank_Seviye = Ana_Tank_Seviye + 10;
+        ELSE
+        	Ana_Tank_Seviye = Ana_Tank_Seviye + kakao_likoru_tanki;
+            kakao_likoru_tanki = 0;
+        END
+        IF seker_tozu_tanki > 10 THEN
+            seker_tozu_tanki = seker_tozu_tanki - 10;
+            Ana_Tank_Seviye = Ana_Tank_Seviye + 10;
+        ELSE
+        	Ana_Tank_Seviye = Ana_Tank_Seviye + seker_tozu_tanki;
+            seker_tozu_tanki = 0;
+        END
+        IF kakao_yagi_tanki > 10 THEN
+            kakao_yagi_tanki = kakao_yagi_tanki - 10;
+            Ana_Tank_Seviye = Ana_Tank_Seviye + 10;
+        ELSE
+        	Ana_Tank_Seviye = Ana_Tank_Seviye + kakao_yagi_tanki;
+            kakao_yagi_tanki = 0;
+        END
+    END
+END
+FUNCTION TankDongu()
+	karistirici_motor = 1;
+    WHILE karistirici_motor = 1 DO
+        TankAzalt();
+        IF sut_tozu_tanki = 0 AND kakao_likoru_tanki = 0 AND seker_tozu_tanki = 0 AND kakao_yagi_tanki = 0 THEN
+            karistirici_motor = 0
+        END
+        Sleep(1);
+    END
+END
+FUNCTION KarisimKontrol()
+    IF Ana_Tank_Seviye > 0 THEN
+        Uyari = 1
+    ELSE
+        TankDongu()
+    END
+END
