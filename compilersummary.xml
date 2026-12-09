@@ -4,392 +4,469 @@
 		<name>_INCLUDE.RDB</name>
 		<major>7</major>
 		<minor>1</minor>
-		<revision>117</revision>
-		<time>1796760380</time>
+		<revision>12</revision>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_VARIABL.RDB</name>
 		<major>7</major>
-		<minor>1</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759281</time>
+		<time>1796785712</time>
+	</RDBInfo>
+	<RDBInfo>
+		<name>_LIBRARY.RDB</name>
+		<major>7</major>
+		<minor>2</minor>
+		<revision>0</revision>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_PARAM.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759281</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_KEYS.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759281</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_KEYBOAR.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_FONTS.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_ROLES.RDB</name>
 		<major>7</major>
-		<minor>83</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796760381</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_USERS.RDB</name>
 		<major>7</major>
-		<minor>83</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796760381</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_SCANNER.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_UNITS.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_PORTS.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_BOARDS.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_REPORTS.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_DEVICES.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_TREND.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_CATEGOR.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_HARDALM.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_DIGALM.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_ANAALM.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_ADVALM.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_ARGANA.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_ARGDIG.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_HRESALM.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_TSDIG.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_TSANA.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_EVENTS.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_ACCUMS.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_PROTDIR.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_MODEMS.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_CLUSTER.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_ALMSRV.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_REPSRV.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_TRNSRV.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_NETADDR.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_LOCVAR.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_PAGES.RDB</name>
 		<major>7</major>
-		<minor>74</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796760381</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_EQUIP.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_PAGEMEN.RDB</name>
 		<major>7</major>
 		<minor>1</minor>
-		<revision>21</revision>
-		<time>1796759282</time>
+		<revision>5</revision>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_EQSTATE.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_EQTYPE.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_OPCSRV.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_LANG.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_EWSSRV.RDB</name>
 		<major>7</major>
-		<minor>22</minor>
+		<minor>6</minor>
 		<revision>0</revision>
-		<time>1796759282</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>PageMenu.RDB</name>
 		<major>7</major>
-		<minor>62</minor>
-		<revision>2</revision>
-		<time>1796759282</time>
+		<minor>3</minor>
+		<revision>0</revision>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>!Startup.RDB</name>
 		<major>7</major>
-		<minor>27</minor>
+		<minor>3</minor>
 		<revision>0</revision>
-		<time>1796760381</time>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>!sg1_xpitune.RDB</name>
 		<major>7</major>
-		<minor>18</minor>
-		<revision>2</revision>
-		<time>1796759282</time>
+		<minor>3</minor>
+		<revision>0</revision>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>!LibAlarmFilterPopup.RDB</name>
 		<major>7</major>
-		<minor>62</minor>
-		<revision>2</revision>
-		<time>1796759282</time>
+		<minor>3</minor>
+		<revision>0</revision>
+		<time>1796785712</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>Tab_Style_Startup.RDB</name>
 		<major>7</major>
-		<minor>62</minor>
-		<revision>2</revision>
-		<time>1796759282</time>
+		<minor>3</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>Karistirma.RDB</name>
 		<major>7</major>
-		<minor>13</minor>
-		<revision>2</revision>
-		<time>1796759282</time>
+		<minor>3</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>Inceltme.RDB</name>
 		<major>7</major>
-		<minor>6</minor>
+		<minor>3</minor>
 		<revision>0</revision>
-		<time>1796760381</time>
+		<time>1796785713</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>!sg1_itune.RDB</name>
 		<major>7</major>
-		<minor>18</minor>
-		<revision>2</revision>
-		<time>1796759282</time>
+		<minor>3</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>konclama.RDB</name>
 		<major>7</major>
-		<minor>20</minor>
-		<revision>2</revision>
-		<time>1796759282</time>
+		<minor>3</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>temperleme.RDB</name>
 		<major>7</major>
-		<minor>18</minor>
-		<revision>2</revision>
-		<time>1796759282</time>
+		<minor>4</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_VBCODE.RDB</name>
 		<major>7</major>
 		<minor>0</minor>
-		<revision>190</revision>
-		<time>1796760381</time>
+		<revision>19</revision>
+		<time>1796785713</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_GROUPS.RDB</name>
 		<major>7</major>
 		<minor>1</minor>
-		<revision>82</revision>
-		<time>1796760381</time>
+		<revision>5</revision>
+		<time>1796785713</time>
 	</RDBInfo>
 	<RDBInfo>
 		<name>_PROJECT.RDB</name>
 		<major>7</major>
 		<minor>1</minor>
-		<revision>71</revision>
-		<time>1796760381</time>
+		<revision>5</revision>
+		<time>1796785713</time>
+	</RDBInfo>
+	<RDBInfo>
+		<name>_lanit-IT.RDB</name>
+		<major>7</major>
+		<minor>0</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
+	</RDBInfo>
+	<RDBInfo>
+		<name>_lanko-KR.RDB</name>
+		<major>7</major>
+		<minor>0</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
+	</RDBInfo>
+	<RDBInfo>
+		<name>_lanen.RDB</name>
+		<major>7</major>
+		<minor>0</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
+	</RDBInfo>
+	<RDBInfo>
+		<name>_lanja-JP.RDB</name>
+		<major>7</major>
+		<minor>0</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
+	</RDBInfo>
+	<RDBInfo>
+		<name>_lande-DE.RDB</name>
+		<major>7</major>
+		<minor>0</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
+	</RDBInfo>
+	<RDBInfo>
+		<name>_lanhe-IL.RDB</name>
+		<major>7</major>
+		<minor>0</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
+	</RDBInfo>
+	<RDBInfo>
+		<name>_lanzh-CN.RDB</name>
+		<major>7</major>
+		<minor>0</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
+	</RDBInfo>
+	<RDBInfo>
+		<name>_lanes-ES.RDB</name>
+		<major>7</major>
+		<minor>0</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
+	</RDBInfo>
+	<RDBInfo>
+		<name>_lanfr-FR.RDB</name>
+		<major>7</major>
+		<minor>0</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
+	</RDBInfo>
+	<RDBInfo>
+		<name>_lanru-RU.RDB</name>
+		<major>7</major>
+		<minor>0</minor>
+		<revision>0</revision>
+		<time>1796785713</time>
 	</RDBInfo>
 </CompileSummary>

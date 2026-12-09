@@ -11,3 +11,12 @@ konveyor_band	IODev	%M6	uretim	konveyor_band	konveyor_band
 sistem_reset	IODev	%M7	uretim	sistem_reset	sistem_reset
 seker_tozu_tanki	IODev	%MW3	uretim	seker_tozu_tanki	seker_tozu_tanki
 uyari	IODev	%M8	uretim	uyari	uyari
+temper_tank1_sicaklik	IODev	%MW20	uretim	temper_tank1_sicaklik	temper_tank1_sicaklik
+temper_tank1_kg	IODev	%MW21	uretim	temper_tank1_kg	temper_tank1_kg
+temper_tank2_sicaklik	IODev	%MW22	uretim	temper_tank2_sicaklik	temper_tank2_sicaklik
+temper_tank2_kg	IODev	%MW23	uretim	temper_tank2_kg	temper_tank2_kg
+temper_sogutucu	IODev	%M20	uretim	temper_sogutucu	temper_sogutucu
+temper_isitici	IODev	%M21	uretim	temper_isitici	temper_isitici
+temper_pompa1	IODev	%M22	uretim	temper_pompa1	temper_pompa1
+temper_pompa2	IODev	%M23	uretim	temper_pompa2	temper_pompa2
+temper_cikis	IODev	%M24	uretim	temper_cikis	temper_cikis

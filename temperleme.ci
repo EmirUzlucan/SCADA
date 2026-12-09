@@ -1,0 +1,92 @@
+// TEMPERLEME SAYFASI
+// Konclamadan gelen sicak cikolata (45 C) once sogutma tankinda 28 C'ye
+// sogutulur (kristal olusumu), sonra isitma tankina aktarilip 31 C'ye
+// isitilir (bitter cikolata icin tipik degerler).
+//
+// Sol tank  : sogutma tanki  -> sogutucu unite + pompa 1
+// Sag tank  : isitma tanki   -> isitici unite  + pompa 2
+
+// Sol "sensor" butonu: sogutma asamasini baslatir.
+// Tank bossa once konclamadan gelen urunu (1000 kg, 45 C) yukler.
+FUNCTION TemperSogut()
+    IF temper_tank1_kg = 0 THEN
+        temper_tank1_kg = 1000;
+        temper_tank1_sicaklik = 45;
+    END
+
+    temper_sogutucu = 1;
+    temper_pompa1 = 1;
+    WHILE temper_tank1_sicaklik > 28 DO
+        temper_tank1_sicaklik = temper_tank1_sicaklik - 1;
+        Sleep(1);
+    END
+    temper_sogutucu = 0;
+    temper_pompa1 = 0;
+
+    TemperAktar();
+END
+
+// Sogutulan urunu sol tanktan sag tanka 100 kg'lik adimlarla aktarir.
+FUNCTION TemperAktar()
+    temper_tank2_sicaklik = temper_tank1_sicaklik;
+    WHILE temper_tank1_kg > 0 DO
+        IF temper_tank1_kg > 100 THEN
+            temper_tank1_kg = temper_tank1_kg - 100;
+            temper_tank2_kg = temper_tank2_kg + 100;
+        ELSE
+            temper_tank2_kg = temper_tank2_kg + temper_tank1_kg;
+            temper_tank1_kg = 0;
+        END
+        Sleep(1);
+    END
+    temper_tank1_sicaklik = 0;
+END
+
+// Sag "sensor" butonu: isitma asamasini baslatir.
+// Sag tankta urun yoksa uyari verir ve hicbir sey yapmaz.
+FUNCTION TemperIsit()
+    IF temper_tank2_kg = 0 THEN
+        uyari = 1;
+        RETURN;
+    END
+
+    temper_isitici = 1;
+    temper_pompa2 = 1;
+    WHILE temper_tank2_sicaklik < 31 DO
+        temper_tank2_sicaklik = temper_tank2_sicaklik + 1;
+        Sleep(1);
+    END
+    temper_isitici = 0;
+    temper_pompa2 = 0;
+
+    TemperBosalt();
+END
+
+// Temperlenen urunu sag tanktan kaliplama hattina 100 kg'lik adimlarla gonderir.
+// Bosaltma sirasinda temper_cikis = 1 olur (cikis borusu bu tag'e bagli).
+FUNCTION TemperBosalt()
+    temper_cikis = 1;
+    WHILE temper_tank2_kg > 0 DO
+        IF temper_tank2_kg > 100 THEN
+            temper_tank2_kg = temper_tank2_kg - 100;
+        ELSE
+            temper_tank2_kg = 0;
+        END
+        Sleep(1);
+    END
+    temper_cikis = 0;
+    temper_tank2_sicaklik = 0;
+END
+
+// "Reset" butonlari: sayfayi baslangic durumuna dondurur.
+FUNCTION TemperReset()
+    temper_sogutucu = 0;
+    temper_isitici = 0;
+    temper_pompa1 = 0;
+    temper_pompa2 = 0;
+    temper_cikis = 0;
+    temper_tank1_sicaklik = 0;
+    temper_tank1_kg = 0;
+    temper_tank2_sicaklik = 0;
+    temper_tank2_kg = 0;
+END
